@@ -1,0 +1,362 @@
+[
+  {
+    "type": "TableChunk",
+    "element_id": "cb6651dcfa996bca1ecc8aa5540e08af",
+    "text": "Language Size (GB) Files (k) Prop. (%) Language Size (GB) Files (k) Prop. (%) Ada 0.91 126 0.11 Literate Haskell 0.16 20 0.02 Agda 0.26 59 0.03 Lua 0.82 138 0.10",
+    "metadata": {
+      "page_number": 1,
+      "text_as_html": "<table><tr><td>Language</td><td>Size (GB)</td><td>Files (k)</td><td>Prop. (%)</td><td>Language</td><td>Size (GB)</td><td>Files (k)</td><td>Prop. (%)</td></tr><tr><td>Ada</td><td>0.91</td><td>126</td><td>0.11</td><td>Literate Haskell</td><td>0.16</td><td>20</td><td>0.02</td></tr><tr><td>Agda</td><td>0.26</td><td>59</td><td>0.03</td><td>Lua</td><td>0.82</td><td>138</td><td>0.10</td></tr></table>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "TableChunk",
+    "element_id": "0826e0c0631dfa115d32f2748ceb025e",
+    "text": "Alloy 0.07 24 0.01 Makefile 0.92 460 0.12 ANTLR 0.19 38 0.02 Maple 0.03 6 0.00 AppleScript 0.03 17 0.00 Mathematica 0.82 10 0.10 Assembly 0.91 794 0.11 MATLAB 0.01 1 0.00",
+    "metadata": {
+      "page_number": 1,
+      "text_as_html": "<table><tr><td>Alloy</td><td>0.07</td><td>24</td><td>0.01</td><td>Makefile</td><td>0.92</td><td>460</td><td>0.12</td></tr><tr><td>ANTLR</td><td>0.19</td><td>38</td><td>0.02</td><td>Maple</td><td>0.03</td><td>6</td><td>0.00</td></tr><tr><td>AppleScript</td><td>0.03</td><td>17</td><td>0.00</td><td>Mathematica</td><td>0.82</td><td>10</td><td>0.10</td></tr><tr><td>Assembly</td><td>0.91</td><td>794</td><td>0.11</td><td>MATLAB</td><td>0.01</td><td>1</td><td>0.00</td></tr></table>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "is_continuation": true,
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "TableChunk",
+    "element_id": "88fa5c8e1e476c6b635a2c6b76edb125",
+    "text": "Augeas 0.00 1 0.00 OCaml 0.91 139 0.11 AWK 0.09 53 0.01 Pascal 0.79 470 0.10 Batchfile 0.92 859 0.12 Perl 0.81 148 0.10 Bluespec 0.10 15 0.01 PHP 58.92 40,627 7.38",
+    "metadata": {
+      "page_number": 1,
+      "text_as_html": "<table><tr><td>Augeas</td><td>0.00</td><td>1</td><td>0.00</td><td>OCaml</td><td>0.91</td><td>139</td><td>0.11</td></tr><tr><td>AWK</td><td>0.09</td><td>53</td><td>0.01</td><td>Pascal</td><td>0.79</td><td>470</td><td>0.10</td></tr><tr><td>Batchfile</td><td>0.92</td><td>859</td><td>0.12</td><td>Perl</td><td>0.81</td><td>148</td><td>0.10</td></tr><tr><td>Bluespec</td><td>0.10</td><td>15</td><td>0.01</td><td>PHP</td><td>58.92</td><td>40,627</td><td>7.38</td></tr></table>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "is_continuation": true,
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "TableChunk",
+    "element_id": "445385f6feac4e2038df34605cbff002",
+    "text": "C 28.64 27,111 3.59 PowerShell 0.91 236 0.11 C# 58.56 53,739 7.34 Prolog 0.03 5 0.00 Clojure 0.90 295 0.11 Protocol Buffer 0.92 391 0.12 CMake 0.90 359 0.11 Python 120.68 75,188 15.12",
+    "metadata": {
+      "page_number": 1,
+      "text_as_html": "<table><tr><td>C</td><td>28.64</td><td>27,111</td><td>3.59</td><td>PowerShell</td><td>0.91</td><td>236</td><td>0.11</td></tr><tr><td>C#</td><td>58.56</td><td>53,739</td><td>7.34</td><td>Prolog</td><td>0.03</td><td>5</td><td>0.00</td></tr><tr><td>Clojure</td><td>0.90</td><td>295</td><td>0.11</td><td>Protocol Buffer</td><td>0.92</td><td>391</td><td>0.12</td></tr><tr><td>CMake</td><td>0.90</td><td>359</td><td>0.11</td><td>Python</td><td>120.68</td><td>75,188</td><td>15.12</td></tr></table>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "is_continuation": true,
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "TableChunk",
+    "element_id": "cb46babcbc43038fa2eb88d2183c26d5",
+    "text": "CoffeeScript 0.92 361 0.12 R 0.92 158 0.11 Common Lisp 0.92 105 0.11 Racket 0.09 13 0.01 C++ 90.87 36,006 11.39 RMarkdown 6.83 1,606 0.86 CSS 5.63 11,638 0.71 Ruby 15.01 18,526 1.88",
+    "metadata": {
+      "page_number": 1,
+      "text_as_html": "<table><tr><td>CoffeeScript</td><td>0.92</td><td>361</td><td>0.12</td><td>R</td><td>0.92</td><td>158</td><td>0.11</td></tr><tr><td>Common Lisp</td><td>0.92</td><td>105</td><td>0.11</td><td>Racket</td><td>0.09</td><td>13</td><td>0.01</td></tr><tr><td>C++</td><td>90.87</td><td>36,006</td><td>11.39</td><td>RMarkdown</td><td>6.83</td><td>1,606</td><td>0.86</td></tr><tr><td>CSS</td><td>5.63</td><td>11,638</td><td>0.71</td><td>Ruby</td><td>15.01</td><td>18,526</td><td>1.88</td></tr></table>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "is_continuation": true,
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "TableChunk",
+    "element_id": "bf397b69d1b1816b3e05ace7f59b92b3",
+    "text": "CUDA 0.91 115 0.11 Rust 0.61 692 0.08 Dart 0.89 264 0.11 SAS 0.92 70 0.11 Dockerfile 0.04 48 0.00 Scala 0.81 971 0.10 Elixir 0.91 549 0.11 Scheme 0.92 216 0.12",
+    "metadata": {
+      "page_number": 1,
+      "text_as_html": "<table><tr><td>CUDA</td><td>0.91</td><td>115</td><td>0.11</td><td>Rust</td><td>0.61</td><td>692</td><td>0.08</td></tr><tr><td>Dart</td><td>0.89</td><td>264</td><td>0.11</td><td>SAS</td><td>0.92</td><td>70</td><td>0.11</td></tr><tr><td>Dockerfile</td><td>0.04</td><td>48</td><td>0.00</td><td>Scala</td><td>0.81</td><td>971</td><td>0.10</td></tr><tr><td>Elixir</td><td>0.91</td><td>549</td><td>0.11</td><td>Scheme</td><td>0.92</td><td>216</td><td>0.12</td></tr></table>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "is_continuation": true,
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "TableChunk",
+    "element_id": "e74e9432c34f910851a088c2ce38caf7",
+    "text": "Elm 0.92 232 0.12 Shell 13.92 10,890 1.74 Emacs Lisp 0.91 148 0.11 Smalltalk 0.92 880 0.12 Erlang 0.92 145 0.12 Solidity 0.85 83 0.11 F# 0.91 340 0.11 Sparql 0.10 88 0.01",
+    "metadata": {
+      "page_number": 1,
+      "text_as_html": "<table><tr><td>Elm</td><td>0.92</td><td>232</td><td>0.12</td><td>Shell</td><td>13.92</td><td>10,890</td><td>1.74</td></tr><tr><td>Emacs Lisp</td><td>0.91</td><td>148</td><td>0.11</td><td>Smalltalk</td><td>0.92</td><td>880</td><td>0.12</td></tr><tr><td>Erlang</td><td>0.92</td><td>145</td><td>0.12</td><td>Solidity</td><td>0.85</td><td>83</td><td>0.11</td></tr><tr><td>F#</td><td>0.91</td><td>340</td><td>0.11</td><td>Sparql</td><td>0.10</td><td>88</td><td>0.01</td></tr></table>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "is_continuation": true,
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "TableChunk",
+    "element_id": "90ce942a180aa415616e8306391e821b",
+    "text": "Fortran 1.67 654 0.21 SQL 15.14 7,009 1.90 GLSL 0.92 296 0.11 Stan 0.20 41 0.03 Go 2.58 1,365 0.32 Standard ML 0.74 117 0.09 Groovy 0.89 340 0.11 Stata 0.91 122 0.11",
+    "metadata": {
+      "page_number": 1,
+      "text_as_html": "<table><tr><td>Fortran</td><td>1.67</td><td>654</td><td>0.21</td><td>SQL</td><td>15.14</td><td>7,009</td><td>1.90</td></tr><tr><td>GLSL</td><td>0.92</td><td>296</td><td>0.11</td><td>Stan</td><td>0.20</td><td>41</td><td>0.03</td></tr><tr><td>Go</td><td>2.58</td><td>1,365</td><td>0.32</td><td>Standard ML</td><td>0.74</td><td>117</td><td>0.09</td></tr><tr><td>Groovy</td><td>0.89</td><td>340</td><td>0.11</td><td>Stata</td><td>0.91</td><td>122</td><td>0.11</td></tr></table>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "is_continuation": true,
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "TableChunk",
+    "element_id": "456e58f677ab56f930331b87a157cb65",
+    "text": "Haskell 0.87 213 0.11 SystemVerilog 0.91 165 0.11 HTML 30.05 14,998 3.77 TCL 0.90 110 0.11 Idris 0.11 32 0.01 Tesh 0.17 53 0.02 Isabelle 0.74 39 0.09 Tex 20.46 2,867 2.56",
+    "metadata": {
+      "page_number": 1,
+      "text_as_html": "<table><tr><td>Haskell</td><td>0.87</td><td>213</td><td>0.11</td><td>SystemVerilog</td><td>0.91</td><td>165</td><td>0.11</td></tr><tr><td>HTML</td><td>30.05</td><td>14,998</td><td>3.77</td><td>TCL</td><td>0.90</td><td>110</td><td>0.11</td></tr><tr><td>Idris</td><td>0.11</td><td>32</td><td>0.01</td><td>Tesh</td><td>0.17</td><td>53</td><td>0.02</td></tr><tr><td>Isabelle</td><td>0.74</td><td>39</td><td>0.09</td><td>Tex</td><td>20.46</td><td>2,867</td><td>2.56</td></tr></table>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "is_continuation": true,
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "TableChunk",
+    "element_id": "8f46eb02d881ac6bf058f326339d50f8",
+    "text": "Java 148.66 134,367 18.63 Thrift 0.05 21 0.01 Java Server Pages 0.86 1072 0.11 TypeScript 60.62 62,432 7.60 JavaScript 53.84 71,895 6.75 Verilog 0.01 1 0.00 JSON 4.61 11956 0.58 VHDL 0.85 392 0.11",
+    "metadata": {
+      "page_number": 1,
+      "text_as_html": "<table><tr><td>Java</td><td>148.66</td><td>134,367</td><td>18.63</td><td>Thrift</td><td>0.05</td><td>21</td><td>0.01</td></tr><tr><td>Java Server Pages</td><td>0.86</td><td>1072</td><td>0.11</td><td>TypeScript</td><td>60.62</td><td>62,432</td><td>7.60</td></tr><tr><td>JavaScript</td><td>53.84</td><td>71,895</td><td>6.75</td><td>Verilog</td><td>0.01</td><td>1</td><td>0.00</td></tr><tr><td>JSON</td><td>4.61</td><td>11956</td><td>0.58</td><td>VHDL</td><td>0.85</td><td>392</td><td>0.11</td></tr></table>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "is_continuation": true,
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "TableChunk",
+    "element_id": "5f91f9171c039720e36b8082404b9e46",
+    "text": "Julia 0.92 202 0.12 Visual Basic 0.75 73 0.09 Jupyter Notebook 14.38 2,555 1.80 XSLT 0.36 48 0.04 Kotlin 6.00 3,121 0.75 Yacc 0.72 67 0.09 Lean 0.52 68 0.07 YAML 0.74 890 0.09",
+    "metadata": {
+      "page_number": 1,
+      "text_as_html": "<table><tr><td>Julia</td><td>0.92</td><td>202</td><td>0.12</td><td>Visual Basic</td><td>0.75</td><td>73</td><td>0.09</td></tr><tr><td>Jupyter Notebook</td><td>14.38</td><td>2,555</td><td>1.80</td><td>XSLT</td><td>0.36</td><td>48</td><td>0.04</td></tr><tr><td>Kotlin</td><td>6.00</td><td>3,121</td><td>0.75</td><td>Yacc</td><td>0.72</td><td>67</td><td>0.09</td></tr><tr><td>Lean</td><td>0.52</td><td>68</td><td>0.07</td><td>YAML</td><td>0.74</td><td>890</td><td>0.09</td></tr></table>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "is_continuation": true,
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "TableChunk",
+    "element_id": "18a1ac93d6dece27ff1d902a9e49841f",
+    "text": "Literate Agda 0.05 4 0.01 Zig 0.81 70 0.10 Literate CoffeeScript 0.01 3 0.00 Total 797.92 603,173 100.00",
+    "metadata": {
+      "page_number": 1,
+      "text_as_html": "<table><tr><td>Literate Agda</td><td>0.05</td><td>4</td><td>0.01</td><td>Zig</td><td>0.81</td><td>70</td><td>0.10</td></tr><tr><td>Literate CoffeeScript</td><td>0.01</td><td>3</td><td>0.00</td><td>Total</td><td>797.92</td><td>603,173</td><td>100.00</td></tr></table>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "is_continuation": true,
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "CompositeElement",
+    "element_id": "a839b61ca82eb206661fc314c68b1b8d",
+    "text": "Table 1 | A summary of the cleaned training data for the selected programming languages.\n\n3. Training Policy\n\n3.1. Training Strategy\n\n3.1.1. Next Token Prediction",
+    "metadata": {
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "text_as_html": "<p class=\"NarrativeText\">Table 1 | A summary of the cleaned training data for the selected programming languages.</p> <h2 class=\"Heading\">3. Training Policy</h2> <h3 class=\"Heading\">3.1. Training Strategy</h3> <h4 class=\"Heading\">3.1.1. Next Token Prediction</h4>",
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "CompositeElement",
+    "element_id": "a2d00bc4b4a9574fa94a4af602c9973a",
+    "text": "The first training objective for our model is known as next token prediction . In this process, various files are concatenated to form a fixed-length entry. Then, these entries are used to train the",
+    "metadata": {
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "text_as_html": "<p class=\"NarrativeText\"><p class=\"Paragraph\">The first training objective for our model is known as</p><span class=\"UncategorizedText\">next token prediction</span><p class=\"Paragraph\">. In this process, various files are concatenated to form a fixed-length entry. Then, these entries are used to train the model, enabling it to predict the subsequent token based on the provided context.</p></p>",
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "CompositeElement",
+    "element_id": "ad407a62a2b00a0b0439e2b2a34cc526",
+    "text": "entries are used to train the model, enabling it to predict the subsequent token based on the provided context.",
+    "metadata": {
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "text_as_html": "<p class=\"NarrativeText\"><p class=\"Paragraph\">The first training objective for our model is known as</p><span class=\"UncategorizedText\">next token prediction</span><p class=\"Paragraph\">. In this process, various files are concatenated to form a fixed-length entry. Then, these entries are used to train the model, enabling it to predict the subsequent token based on the provided context.</p></p>",
+      "is_continuation": true,
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  },
+  {
+    "type": "CompositeElement",
+    "element_id": "d37ef7199dd508073f5f4c74c8566c86",
+    "text": "6",
+    "metadata": {
+      "filename": "deepseek-coder-page-6-b9f699c6.pdf",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "text_as_html": "<span class=\"PageNumber\">6</span>",
+      "data_source": {
+        "url": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf",
+        "record_locator": {
+          "protocol": "file",
+          "remote_file_path": "file:///home/etl/node/downloads/00000000-0000-0000-0000-000000000001/33286f23-deepseek-coder-page-6-b9f699c6.pdf"
+        }
+      }
+    }
+  }
+]
