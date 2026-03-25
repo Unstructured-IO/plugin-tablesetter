@@ -11,3 +11,42 @@ sometimes be observed that header information is only available in the first chu
 may want it in every chunk from the same table.
 
 Project initially vibe-coded from prompt in prompts/main.md
+
+## Phase 1 Layout
+
+Phase 1 focuses on the reusable core plus a CLI, while keeping a clean seam for the future HTTP plugin.
+
+```text
+src/tablesetter/
+  domain/       # pure table parsing and heuristics
+  app/          # document-level orchestration and settings
+  interfaces/   # CLI now, HTTP adapter later
+tests/
+  unit/
+  integration/
+  e2e/
+benchmarks/
+```
+
+## Developer Experience
+
+This project uses `uv`, `orjson`, `lxml`, `pytest`, and `ruff`.
+
+```bash
+uv sync --all-groups
+make help
+make check
+make status
+uv run ruff check .
+uv run ruff format .
+uv run pytest
+uv run pytest --cov=tablesetter
+```
+
+## CLI
+
+```bash
+cat foo.json | uv run tablesetter > fixedup.json
+cat foo.json | uv run tablesetter --modify-text > fixedup.json
+uv run tablesetter --in foo.json --out fixedup.json
+```
