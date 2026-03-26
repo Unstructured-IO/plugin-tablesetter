@@ -4,7 +4,7 @@ SHELL := /bin/bash
 UV_RUN := uv run
 FIXTURE_BEFORE := prompts/deepseek-coder-page-6-before.json
 
-.PHONY: help sync format lint fix test test-unit test-integration test-e2e cov bench sample check status clean
+.PHONY: help sync format lint fix test test-unit test-integration test-e2e cov bench sample serve check status clean docker-image-ref docker-build docker-smoke repro-docker
 
 help: ## Show available commands
 	@awk 'BEGIN {FS = ": ## "}; /^[a-zA-Z0-9_.-]+: ## / {printf "\033[36m%-18s\033[0m %s\n", $$1, $$2}' $(MAKEFILE_LIST)
@@ -43,6 +43,9 @@ bench: ## Run benchmark smoke tests
 sample: ## Run the CLI against the bundled fixture and print pretty JSON
 	$(UV_RUN) tablesetter --in $(FIXTURE_BEFORE) --pretty
 
+serve: ## Run the phase-2 FastAPI plugin locally on port 8000
+	$(UV_RUN) uvicorn tablesetter.interfaces.http.app:app --host 0.0.0.0 --port 8000 --reload
+
 check: ## Run the main local quality gate
 	$(UV_RUN) ruff check .
 	$(UV_RUN) pytest
@@ -58,3 +61,15 @@ status: ## Show a quick project status snapshot
 
 clean: ## Remove common local caches and reports
 	rm -rf .benchmarks .coverage .pytest_cache .ruff_cache htmlcov
+
+docker-build: ## Build the phase-2 plugin image
+	./scripts/docker_build.sh
+
+docker-image-ref: ## Print the current source-derived Docker image ref
+	@./scripts/docker_build_env.py | sed -n 's/^IMAGE_REF=//p'
+
+docker-smoke: ## Build a fresh image and smoke-test the containerized HTTP plugin
+	./scripts/docker_smoke.sh
+
+repro-docker: ## Run the repeatable Docker detached-run repro harness
+	./scripts/repro_docker_detach.sh --build

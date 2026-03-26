@@ -50,3 +50,31 @@ cat foo.json | uv run tablesetter > fixedup.json
 cat foo.json | uv run tablesetter --modify-text > fixedup.json
 uv run tablesetter --in foo.json --out fixedup.json
 ```
+
+## HTTP Plugin
+
+Phase 2 adds a FastAPI server that implements the Unstructured plugin v3 endpoints, including
+`/metadata`, `/v3/schema`, and `/v3/invoke`.
+
+```bash
+make serve
+uv run tablesetter-http
+make docker-image-ref
+make docker-build
+make docker-smoke
+make repro-docker
+```
+
+`/v3/invoke` supports both:
+- inline base64 input and output descriptors
+- mounted file path input and output descriptors
+
+The Docker workflow now uses a source-derived image tag plus runtime provenance tags in `/metadata`,
+so a stale local image is immediately visible.
+
+For the Docker detached-run investigation, use the repeatable harness:
+
+```bash
+./scripts/repro_docker_detach.sh
+./scripts/repro_docker_detach.sh --build
+```

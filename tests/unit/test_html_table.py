@@ -20,8 +20,7 @@ def test_parse_table_detects_explicit_header() -> None:
 
 def test_prepend_header_rows_preserves_table_shape() -> None:
     source = parse_table_html(
-        "<table><tr><td>Month</td><td>Widgets</td></tr>"
-        "<tr><td>Jan</td><td>44.5</td></tr></table>"
+        "<table><tr><td>Month</td><td>Widgets</td></tr><tr><td>Jan</td><td>44.5</td></tr></table>"
     )
     assert source is not None
     assert source.header is not None

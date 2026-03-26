@@ -9,15 +9,20 @@ description = "Repair detached HTML table headers in chunked Unstructured docume
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+  "fastapi>=0.115.0",
   "lxml>=5.3.0",
   "orjson>=3.10.0",
+  "utic-public-types>=3.2.1,<4",
+  "uvicorn>=0.34.0",
 ]
 
 [project.scripts]
 tablesetter = "tablesetter.interfaces.cli:main"
+tablesetter-http = "tablesetter.interfaces.http.app:main"
 
 [dependency-groups]
 dev = [
+  "httpx>=0.28.0",
   "pytest>=8.3.0",
   "pytest-benchmark>=5.1.0",
   "pytest-cov>=5.0.0",
@@ -40,4 +45,3 @@ select = ["B", "E", "F", "I", "UP"]
 
 [tool.coverage.run]
 source = ["tablesetter"]
-
