@@ -1,0 +1,23 @@
+Dockerfile
+  s_1cb18daaec7d54::t_d8b3b7f9339cee 3-4
+  s_1cb18daaec7d54::t_e052a4163b292a 9-12
+  s_1cb18daaec7d54::t_8f2cb6c4fe66ed 6-8,13-15
+  s_1cb18daaec7d54::t_aff0f20ba7de95 16,22
+  s_1cb18daaec7d54::t_cb20a065ae86b3 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8a938f91472dcf20bf389c5c3a3e91225cfb256b",
+  "prompts": {},
+  "sessions": {
+    "s_1cb18daaec7d54": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa59996a-9e12-481c-9c4a-8f138e7de29a",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "aballman <aballman@unstructured.io>"
+    }
+  }
+}
